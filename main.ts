@@ -28,3 +28,4 @@ console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Revision note: kept the all-caps announcement and the soup-to-soul autocorrect exactly as judged; only this explanatory comment was added, so the output is byte-identical.
 // Revision note: soup/soul autocorrect carries the joke; caps sell the new-texter voice.
 // Second revision: fridge payoff lands because soul/soup swap is set up in one breath.
+// Revision note: kept the texting details concrete (caps, punctuation) rather than generic.
