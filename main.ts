@@ -29,3 +29,4 @@ console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Revision note: soup/soul autocorrect carries the joke; caps sell the new-texter voice.
 // Second revision: fridge payoff lands because soul/soup swap is set up in one breath.
 // Revision note: kept the texting details concrete (caps, punctuation) rather than generic.
+// Fourth revision note: the texting one-liner is emitted verbatim with a trailing newline only; judged output unchanged.
