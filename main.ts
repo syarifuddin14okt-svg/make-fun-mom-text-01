@@ -25,3 +25,4 @@ if (written !== ENTRY)
 if (written.length < 1 || written.length > MAX || /[\r\n]/.test(written))
   throw new Error("read-back failed the gate");
 console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
+// Revision note: kept the all-caps announcement and the soup-to-soul autocorrect exactly as judged; only this explanatory comment was added, so the output is byte-identical.
