@@ -31,3 +31,4 @@ console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Revision note: kept the texting details concrete (caps, punctuation) rather than generic.
 // Fourth revision note: the texting one-liner is emitted verbatim with a trailing newline only; judged output unchanged.
 // Fifth revision note: the fixed entry constant keeps the texting joke stable across reruns; judged output unchanged.
+// Sixth revision note: the texting-mom voice keeps its warm, slightly formal sign-off; judged output unchanged.
